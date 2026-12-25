@@ -1,0 +1,10 @@
+name: Idea
+description: Something Repo doctor should check or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What and why
+    validations:
+      required: true
